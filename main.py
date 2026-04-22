@@ -100,4 +100,5 @@ def main():
         parser.print_help()
 
 if __name__ == '__main__':
+    print("欢迎使用待办事项工具")
     main()
